@@ -25,11 +25,11 @@ img{max-width:100%;display:block}
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% center}
 .hero .tabbar{background:rgba(251,251,253,.55)}
-.hero-body{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 20px 32px;max-width:980px;margin:0 auto;width:100%}
-.headline-card{align-self:flex-start;background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius);padding:22px 26px;max-width:520px}
+.hero-body{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:32px max(16px,4vw);max-width:980px;margin:0 auto;width:100%}
+.headline-card{align-self:center;width:min(720px,100%);text-align:center;background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius);padding:26px 32px}
 .headline-card h1{font-size:clamp(28px,6vw,44px);letter-spacing:-.02em;line-height:1.12}
 .headline-card p{color:var(--muted);margin-top:8px}
-.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:min(720px,100%)}
 .door{background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius);padding:20px;color:var(--ink)}
 .door h2{font-size:20px;letter-spacing:-.01em}
 .door p{color:var(--muted);font-size:14px;margin:6px 0 14px}
