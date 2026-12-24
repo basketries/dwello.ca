@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know My Numbers — Free Business Valuation — Dwello</title>
+<meta name="description" content="Free business valuation estimate from Charles Sebastian, REALTOR® at Real Brokerage. Enter your numbers and see what your BC business could be worth.">
+<meta property="og:title" content="Know My Numbers — Free Business Valuation — Dwello">
+<meta property="og:description" content="What is your business worth? Free SDE valuation estimate with Charles Sebastian, REALTOR® at Real Brokerage.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dwello.ca/business/valuation">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="tint-valuation">
+<header class="tabbar">
+  <div class="wrap">
+    <a class="logo" href="/">Dwello<span>.</span></a>
+    <nav>
+      <a href="/clients-search">Buy</a>
+      <a href="/sell-your-home">Sell</a>
+      <a href="/business">Business</a>
+      <a href="/business-listings">Listings</a>
+      <a href="/business/valuation" aria-current="page">Know My Numbers</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Know my numbers</h1>
+      <p>What could your business sell for? Enter a typical year — costs can be dollars or % of revenue. This is a free estimate, <strong>not an appraisal</strong> or formal valuation.</p>
+    </div>
+
+    <section class="card">
+      <h2>Free business valuation</h2>
+      <div class="field"><label for="revenue">Annual revenue ($)</label><input id="revenue" type="number" min="0" inputmode="numeric" placeholder="e.g. 650000"></div>
+      <div class="field"><label for="cogs">Cost of goods sold</label>
+        <div class="amount-row"><input id="cogs" type="number" min="0" inputmode="decimal"><select id="cogs-unit" aria-label="COGS unit"><option value="$">$</option><option value="%">% of revenue</option></select></div></div>
+      <div class="field"><label for="labour">Labour</label>
+        <div class="amount-row"><input id="labour" type="number" min="0" inputmode="decimal"><select id="labour-unit" aria-label="Labour unit"><option value="$">$</option><option value="%">% of revenue</option></select></div></div>
+      <div class="field"><label for="rent">Rent</label>
+        <div class="amount-row"><input id="rent" type="number" min="0" inputmode="decimal"><select id="rent-unit" aria-label="Rent unit"><option value="$">$</option><option value="%">% of revenue</option></select></div></div>
+      <div class="field"><label for="other">Other operating costs</label>
+        <div class="amount-row"><input id="other" type="number" min="0" inputmode="decimal"><select id="other-unit" aria-label="Other costs unit"><option value="$">$</option><option value="%">% of revenue</option></select></div></div>
+      <div class="field"><label for="addbacks">Owner add-backs ($)</label><input id="addbacks" type="number" min="0" inputmode="numeric" placeholder="Owner salary, one-offs, personal expenses run through the business"></div>
+      <div class="field"><label for="multiple">Earnings multiple (× SDE)</label><input id="multiple" type="number" min="0" step="0.05" value="2.30"></div>
+      <div class="btn-row">
+        <button class="btn" id="calc-btn" type="button">Calculate my estimate</button>
+        <button class="btn btn-wa" id="example-btn" type="button">See a worked example</button>
+      </div>
+
+      <div class="result" id="result" aria-live="polite">
+        <p class="muted">Estimated value (likely)</p>
+        <p class="likely" id="likely"></p>
+        <p class="range" id="range"></p>
+        <table><tbody id="breakdown"></tbody></table>
+        <p class="muted" style="margin-top:12px">Estimate only — a broker opinion based on the numbers you entered, not an appraisal or formal valuation. Actual sale price depends on verified financials, lease, assets and market demand.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Email me this estimate</h2>
+      <form data-lead-form data-subject="Dwello — Valuation estimate by email" data-success="Thanks — Charles will email your estimate shortly.">
+        <input type="hidden" name="valuation_summary" value="Calculator not run yet">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <label class="consent"><input type="checkbox" name="casl_consent" value="yes" required>
+          <span>I consent to Charles Sebastian (Real Brokerage) emailing my estimate and contacting me about selling my business. I can withdraw consent anytime.</span></label>
+        <div class="btn-row">
+          <button class="btn" type="submit" data-label="Email my estimate">Email my estimate</button>
+          <a class="btn btn-wa" href="https://wa.me/12369000800?text=Hi%20Charles%2C%20I%20ran%20the%20Dwello%20business%20valuation%20and%20I%27d%20like%20to%20talk%20about%20my%20numbers.">WhatsApp Charles</a>
+        </div>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Detailed valuation report — $69.99</h2>
+      <p class="muted">A fuller written report on your business with a 30-minute review call with Charles. If you list your business with Charles, the $69.99 comes off what you owe. Register your interest below — no payment is taken on this page; Charles will confirm details with you first.</p>
+      <form data-lead-form data-subject="Dwello — Detailed valuation report $69.99 (register interest)" data-success="Thanks — your interest in the $69.99 detailed report is registered. Charles will confirm next steps; no payment taken yet.">
+        <input type="hidden" name="valuation_summary" value="Calculator not run yet">
+        <div class="field"><label for="r-name">Your name</label><input id="r-name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="r-phone">Phone</label><input id="r-phone" name="phone" type="tel" required autocomplete="tel"></div>
+        <div class="field"><label for="r-business">Business type &amp; location</label><input id="r-business" name="business" placeholder="e.g. Pizza franchise, Langley"></div>
+        <label class="consent"><input type="checkbox" name="casl_consent" value="yes" required>
+          <span>I consent to Charles Sebastian (Real Brokerage) contacting me about the $69.99 detailed valuation report. I can withdraw consent anytime.</span></label>
+        <div class="btn-row">
+          <button class="btn" type="submit" data-label="Get the detailed report — $69.99">Get the detailed report — $69.99</button>
+        </div>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <p class="crosslink">Selling a home instead? <a href="/sell-your-home">Get a home evaluation →</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="name-card">
+      <img data-dwello-img="charles" alt="Charles Sebastian">
+      <div class="who">
+        <strong>Charles Sebastian</strong>
+        <span>REALTOR® · Real Brokerage · Lower Mainland and Fraser Valley</span>
+        <span>2026 Member of the M.L.S. Medallion Club, Fraser Valley Real Estate Board</span>
+        <span><a href="tel:+12369000800">236.900.0800</a> · <a href="mailto:theyesrealtor@gmail.com">theyesrealtor@gmail.com</a></span>
+        <span><a href="https://charlessebastian.ca/clients">charlessebastian.ca/clients</a></span>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="https://cal.com/theyesrealtor/30min">Book a call</a>
+        <a class="btn btn-wa" href="https://wa.me/12369000800?text=Hi%20Charles%2C%20I%27d%20like%20to%20know%20what%20my%20business%20is%20worth.">WhatsApp</a>
+      </div>
+    </div>
+    <p class="fineprint">Dwello is operated by Charles Sebastian, REALTOR® at Real Brokerage. Valuation figures are estimates, not appraisals.</p>
+  </div>
+</footer>
+<script src="/assets/js/images.js"></script>
+<script src="/assets/js/site.js"></script>
+<script src="/assets/js/valuation.js"></script>
+</body>
+</html>

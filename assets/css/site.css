@@ -1,0 +1,91 @@
+/* Dwello — light Apple-style frosted glass. Primary #0071E3, WhatsApp #6E5BFF. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#0071E3;--violet:#6E5BFF;--ink:#1d1d1f;--muted:#6e6e73;--card:rgba(255,255,255,.82);--border:rgba(0,0,0,.08);--radius:20px}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);line-height:1.5;overflow-x:hidden;background:#f5f5f7}
+body.tint-search{background:linear-gradient(160deg,#e8f3fe,#f5f5f7 55%)}
+body.tint-sell{background:linear-gradient(160deg,#fdf0e6,#f5f5f7 55%)}
+body.tint-business{background:linear-gradient(160deg,#fdeee4,#f5f5f7 55%)}
+body.tint-listings{background:linear-gradient(160deg,#efeaff,#f5f5f7 55%)}
+body.tint-valuation{background:linear-gradient(160deg,#e9ecfe,#f5f5f7 55%)}
+a{color:var(--blue);text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px;width:100%}
+
+/* Frosted tab bar */
+.tabbar{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);background:rgba(251,251,253,.72);border-bottom:1px solid var(--border)}
+.tabbar .wrap{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.logo span{color:var(--blue)}
+.tabbar nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+.tabbar nav a{color:var(--ink);font-size:14px}
+.tabbar nav a[aria-current="page"]{color:var(--blue);font-weight:600}
+
+/* Landing full-page hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% center}
+.hero .tabbar{background:rgba(251,251,253,.55)}
+.hero-body{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 20px 32px;max-width:980px;margin:0 auto;width:100%}
+.headline-card{align-self:flex-start;background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius);padding:22px 26px;max-width:520px}
+.headline-card h1{font-size:clamp(28px,6vw,44px);letter-spacing:-.02em;line-height:1.12}
+.headline-card p{color:var(--muted);margin-top:8px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.door{background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius);padding:20px;color:var(--ink)}
+.door h2{font-size:20px;letter-spacing:-.01em}
+.door p{color:var(--muted);font-size:14px;margin:6px 0 14px}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:980px;padding:11px 22px;font-size:15px;font-weight:600;cursor:pointer;text-align:center}
+.btn:hover{background:#0077ed}
+.btn-wa{background:var(--violet)}
+.btn-wa:hover{background:#7d6bff}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+/* Page sections */
+main{padding:36px 0 8px}
+.page-head h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em;line-height:1.15}
+.page-head p{color:var(--muted);margin-top:8px;max-width:640px}
+.card{background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-top:20px}
+.card h2{font-size:21px;letter-spacing:-.01em;margin-bottom:8px}
+.card h3{font-size:17px;margin-bottom:6px}
+.muted{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.doors{grid-template-columns:1fr 1fr;gap:10px}.door{padding:16px}.door h2{font-size:17px}.door .btn{padding:10px 14px;font-size:14px;white-space:nowrap}.headline-card{padding:18px 20px}.tabbar nav{gap:12px;margin-left:0}}
+ul.clean{list-style:none}
+ul.clean li{padding:10px 0;border-bottom:1px solid var(--border)}
+ul.clean li:last-child{border-bottom:0}
+.badge{display:inline-block;background:#e8f3fe;color:var(--blue);font-size:12px;font-weight:600;border-radius:980px;padding:3px 10px}
+.price{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:6px 0}
+.price s{color:var(--muted);font-weight:400;font-size:17px}
+.crosslink{margin-top:22px;font-size:14px}
+
+/* Forms */
+form .field{margin-top:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:11px 13px;border:1px solid rgba(0,0,0,.16);border-radius:12px;background:rgba(255,255,255,.9);color:var(--ink)}
+textarea{min-height:88px;resize:vertical}
+.amount-row{display:grid;grid-template-columns:1fr 92px;gap:8px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:13px;color:var(--muted)}
+.consent input{width:auto;margin-top:3px;flex:none}
+.form-status{margin-top:14px;font-size:15px}
+.form-status.success{background:#e9f7ee;border-radius:12px;padding:14px}
+.form-status.error{background:#fdecec;border-radius:12px;padding:14px}
+
+/* Valuation result */
+.result{display:none;margin-top:20px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+.result.show{display:block}
+.result .likely{font-size:clamp(30px,6vw,42px);font-weight:700;letter-spacing:-.02em}
+.result .range{color:var(--muted)}
+.result table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.result td{padding:7px 0;border-bottom:1px solid var(--border)}
+.result td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.result tr.total td{font-weight:700;border-bottom:0}
+
+/* Single boxed footer name card */
+footer{padding:28px 0 40px}
+.name-card{display:flex;gap:18px;align-items:center;background:#fff;border:2px solid var(--blue);border-radius:var(--radius);padding:20px 24px;box-shadow:0 8px 30px rgba(0,0,0,.08);flex-wrap:wrap}
+.name-card img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+.name-card .who{flex:1;min-width:220px}
+.name-card .who strong{font-size:19px;display:block}
+.name-card .who span{display:block;color:var(--muted);font-size:14px}
+.fineprint{color:var(--muted);font-size:12px;margin-top:16px;text-align:center}
